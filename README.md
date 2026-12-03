@@ -38,7 +38,7 @@
 - 📚 Currently learning **Embedded C, RTOS & Power Electronics**
 - 🎯 **Fun fact:** I like turning circuits and code into things that actually work
 - 🤝 Open to collaborating on **embedded, IoT & web** work
-- 📫 Reach me: **YOUR-EMAIL@gmail.com**
+- 📫 Reach me: **ramachandranragu87@gmail.com**
 
 </td>
 <td width="32%" align="center" valign="middle">
